@@ -1,0 +1,9 @@
+import mysql.connector
+
+def conectar():
+    return mysql.connector.connect(
+        host="localhost",          # Endereço do servidor MySQL
+        user="root",               # Usuário do banco de dados
+        password="root@root",               # Senha do MySQL (altere se houver)
+        database="achadoss_perdidos"  # Nome do banco criado no Módulo 2
+    )
